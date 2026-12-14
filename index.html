@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>টাস্ক ম্যানেজার অ্যাপ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>আমার টোডো লিস্ট</h1>
+            <p>আপনার দৈনন্দিন কাজগুলো সহজেই পরিচালনা করুন</p>
+        </header>
+
+        <div class="task-input-section">
+            <form id="task-form">
+                <input type="text=" id="task-input" placeholder="নতুন টাস্ক লিখুন..." required>
+                <button type="submit" id="add-btn">যোগ করুন</button>
+            </form>
+        </div>
+
+        <div class="filter-section">
+            <button class="filter-btn active" data-filter="all">সব</button>
+            <button class="filter-btn" data-filter="active">চলমান</button>
+            <button class="filter-btn" data-filter="completed">সম্পন্ন</button>
+        </div>
+
+        <div class="task-list-section">
+            <ul id="task-list">
+                <!-- টাস্ক আইটেমগুলো এখানে জাভাস্ক্রিপ্ট দিয়ে রেন্ডার হবে -->
+            </ul>
+            <div id="empty-state" class="hidden">
+                <p>কোনো টাস্ক নেই! নতুন টাস্ক যোগ করুন।</p>
+            </div>
+        </div>
+
+        <footer>
+            <p id="task-count">০টি টাস্ক বাকি আছে</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
